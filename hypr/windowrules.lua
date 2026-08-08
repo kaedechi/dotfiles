@@ -80,3 +80,37 @@ hl.window_rule({
 
 	size = {806, 548},
 })
+-- Path of Exile
+hl.window_rule({
+    name = "poe-rule",
+    match = {
+        class = "^(pathofexilesteam.exe|steam_app_238960)$",
+        -- title = "^(Path of Exile)$",
+    },
+    tile = true,
+    content = "game",
+    -- float = true,
+})
+
+-- Awakened PoE Trade
+hl.window_rule({
+    name = "apt-rule",
+    match = {
+        class = "^(awakened-poe-trade|Awakened-poe-trade)$",
+    },
+    float = true,
+    border_size = 0,
+    no_blur = true,
+    no_shadow = true,
+    no_anim = true,
+    no_follow_mouse = true,
+    -- pin = true,
+})
+
+hl.window_rule({
+name = "wow",
+match = {
+title = "World-of-Warcraft"},
+
+fullscreen = true,
+})
