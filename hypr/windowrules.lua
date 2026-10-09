@@ -71,14 +71,13 @@ hl.window_rule({
     float = true,
 })
 hl.window_rule({
+
 	name = "runelite",
 	match = { 
-	class = "net-runelite-client-RuneLite",
+	class = "net-runelite-launcher-Launcher",
 },
 	float = true,
 	workspace = "1 silent",
-
-	size = {806, 548},
 })
 -- Path of Exile
 hl.window_rule({
@@ -105,12 +104,4 @@ hl.window_rule({
     no_anim = true,
     no_follow_mouse = true,
     -- pin = true,
-})
-
-hl.window_rule({
-name = "wow",
-match = {
-title = "World-of-Warcraft"},
-
-fullscreen = true,
 })
