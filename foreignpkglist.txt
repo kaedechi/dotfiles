@@ -1,0 +1,5 @@
+maplemono-ttf
+paru
+paru-debug
+vesktop-bin
+xdg-desktop-portal-hyprland-git

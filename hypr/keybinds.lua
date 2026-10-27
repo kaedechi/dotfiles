@@ -12,12 +12,12 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen("maximized", "toggle")) 
---hl.bind("PRINT",  hl.dsp.exec_cmd("hyprshot -m region"))
+hl.bind("PRINT",  hl.dsp.exec_cmd("hyprshot -m  region -z"))
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down",  hl.dsp.focus({ direction = "down" }))
-hl.bind("  Print", hl.dsp.exec_cmd('grim -g "$(slurp -d)" - | wl-copy'))
+--hl.bind("  Print", hl.dsp.exec_cmd('grim -g "$(slurp -d)" - | wl-copy'))
 for i = 1, 10 do
     local key = i % 10 -- 10 maps to key 0
     hl.bind(mainMod .. " + " .. key,             hl.dsp.focus({ workspace = i}))
