@@ -68,16 +68,6 @@ hl.window_rule({
     match = {
         initial_class = "ranger",
     },
-    float = true,
-})
-hl.window_rule({
-
-	name = "runelite",
-	match = { 
-	class = "net-runelite-launcher-Launcher",
-},
-	float = true,
-	workspace = "1 silent",
 })
 -- Path of Exile
 hl.window_rule({
@@ -104,4 +94,13 @@ hl.window_rule({
     no_anim = true,
     no_follow_mouse = true,
     -- pin = true,
+})
+hl.window_rule({
+    name = "rl-rule",
+    match = {
+        class = "net-runelite-launcher-Launcher",
+    },
+    workspace = "1 silent",
+    float = true,
+    size = { 765, 514 },
 })
