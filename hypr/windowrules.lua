@@ -96,11 +96,11 @@ hl.window_rule({
     -- pin = true,
 })
 hl.window_rule({
-    name = "rl-rule",
-    match = {
-        class = "net-runelite-launcher-Launcher",
-    },
-    workspace = "1 silent",
-    float = true,
-    size = { 765, 514 },
+	name = "runelite-tooltips",
+	match = {
+		class = "^(net-runelite-launcher-Launcher)$",
+		title = "^win(.*)$",
+	},
+	workspace = "1 silent",
+	no_initial_focus = true,
 })
